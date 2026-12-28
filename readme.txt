@@ -1,6 +1,6 @@
                  MUGEN RESOURCE DECOMPILER
                      
-                      Version 2.0.8.1
+                      Version 2.0.9
 
            This software was made by Popov Evgeniy Alekseyevich
 
@@ -12,16 +12,16 @@ Windows Vista or higher for 64-bit systems
 The program description.
 
 MUGEN RESOURCE DECOMPILER is a graphic shell for SFF DECOMPILER and SND EXTRACT.
-Put the executable files of these tools in the MUGEN RESOURCE DECOMPILER directory before the first start.
+Put the executable files of these tools to the MUGEN RESOURCE DECOMPILER directory before the first start.
 
 License.
 
-This program is distributed under the GNU GENERAL PUBLIC LICENSE.
+This program is distributed under the GNU GENERAL PUBLIC LICENSE (version 2 or later) terms.
 
 The source code.
 
 The code is included in the source.zip archive.
-It can be compiled under Lazarus 4.8 or higher.
+It can be compiled under Lazarus 5.0 RC2 or higher.
 
 Version history.
 
@@ -56,3 +56,4 @@ Version history.
 2.0.5-2.0.6: The small changes.
 2.0.7-2.0.8: The program has been adapted to the new versions of SFF DECOMPILER and SND EXTRACT.
 2.0.8.1: The documentation has been updated.
+2.0.9: The program has been adapted to the new versions of SFF DECOMPILER and SND EXTRACT.
